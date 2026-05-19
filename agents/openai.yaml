@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-DLC Methodology"
+  short_description: "Run PM-friendly AI-DLC requirements, review, and handoff workflows"
+  default_prompt: "Use $aidlc-methodology to clarify this requirement, produce PM-ready artifacts, and prepare an engineering handoff."
